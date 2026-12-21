@@ -12,11 +12,12 @@ A NIST SP 800-30 Rev. 1 risk assessment plan focused on identity and access. Ver
 
 ---
 
-## Read the document
+## Read the documents
 
 | Document | Pages | Description |
 |---|---|---|
 | [Identity Risk Assessment Plan (v2.0)](Identity_Risk_Assessment_Plan_v2.0.pdf) | 5 | Scope, evidence sources, risk model, roles, and monitoring schedule |
+| [Identity Risk Register](WatchGuard_Identity_Risk_Register.xlsx) | Excel | The completed register: 7 identity risks rated, mapped to controls, and tied to POA&M items |
 
 ---
 
