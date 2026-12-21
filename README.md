@@ -6,6 +6,8 @@
 
 A NIST SP 800-30 Rev. 1 risk assessment plan focused on identity and access. Version 2.0 narrows the original WatchGuard plan to the risks that come from how identities are created, granted access, authenticated, reviewed, and removed, and maps each risk area to NIST SP 800-53 AC, IA, and AU controls.
 
+**[View this project on my portfolio website](https://shaneebanks.com/#projects)**
+
 > **Fictional scenario.** Winterfell Cyber Solutions, WatchGuard, and all people and data in this plan are fictional and created for portfolio purposes.
 
 ---
